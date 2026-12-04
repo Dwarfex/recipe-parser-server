@@ -10,7 +10,7 @@ beautifulsoup4==4.14.3
     #   recipe-scrapers
 blinker==1.9.0
     # via flask
-certifi==2026.4.22
+certifi==2026.10.18
     # via requests
 charset-normalizer==3.4.7
     # via requests
