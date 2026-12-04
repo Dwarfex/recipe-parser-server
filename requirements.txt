@@ -26,7 +26,7 @@ html5lib==1.1
     # via
     #   mf2py
     #   pyrdfa3
-idna==3.13
+idna==3.15
     # via requests
 isodate==0.7.2
     # via recipe-scrapers
@@ -36,12 +36,12 @@ jinja2==3.1.6
     # via flask
 jstyleson==0.0.2
     # via extruct
-lxml==6.1.0
+lxml==6.2.1
     # via
     #   extruct
     #   html-text
     #   lxml-html-clean
-lxml-html-clean==0.4.4
+lxml-html-clean==0.4.7
     # via
     #   extruct
     #   html-text
@@ -68,11 +68,11 @@ requests==2.33.1
     #   pyrdfa3
 six==1.17.0
     # via html5lib
-soupsieve==2.8.4
+soupsieve==4.0
     # via beautifulsoup4
 typing-extensions==4.15.0
     # via beautifulsoup4
-urllib3==2.6.3
+urllib3==2.8.0
     # via requests
 w3lib==2.4.1
     # via extruct
@@ -80,5 +80,5 @@ waitress==3.0.2
     # via -r requirements.in
 webencodings==0.5.1
     # via html5lib
-werkzeug==3.1.8
+werkzeug==3.1.9
     # via flask
