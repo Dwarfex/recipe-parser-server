@@ -60,7 +60,7 @@ rdflib==7.6.0
     # via
     #   extruct
     #   pyrdfa3
-recipe-scrapers==15.11.0
+recipe-scrapers==15.14.0
     # via -r requirements.in
 requests==2.33.1
     # via
