@@ -7,9 +7,16 @@ from flask import request
 from flask import jsonify
 from waitress import serve
 import logging
+import sys
 from urllib.parse import urlparse
 
 app = Flask(__name__)
+MAX_REQUEST_BODY_SIZE = 16 * 1024 * 1024
+SERVER_OPTIONS = {
+    'max_request_body_size': MAX_REQUEST_BODY_SIZE,
+    'inbuf_overflow': sys.maxsize,
+    'outbuf_overflow': sys.maxsize,
+}
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
@@ -102,4 +109,9 @@ def example():
 
 if __name__ == "__main__":
 
-    serve(app, host="0.0.0.0", port=5127)
+    serve(
+        app,
+        host="0.0.0.0",
+        port=5127,
+        **SERVER_OPTIONS,
+    )
